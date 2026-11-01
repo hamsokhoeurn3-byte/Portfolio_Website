@@ -11,6 +11,7 @@ composer install
 # 2. Copy env
 cp .env.example .env
 php artisan key:generate
+php artisan migrate
 
 # 3. Serve
 php artisan serve
